@@ -5,14 +5,15 @@
 #include "Draw/Draw.hpp"
 #include "AssetManager/assetManager.hpp"
 #include "Ui/MainMenu/mainMenu.hpp"
-
+#include "VertexBatch/vertexBatch.hpp"
 Draw::Draw():
 	window(sf::VideoMode({1920, 1080}), "VNScratch"){}
 
 void Draw::run()
 {
-	mainMenu m;
-	sf::Sprite sprite = m.Menu();
+	//mainMenu m;
+	vertexBatch vt;
+	//sf::Sprite sprite = m.Menu();
 	while (window.isOpen())
 	{
            
@@ -31,7 +32,7 @@ void Draw::run()
 	
 		}	
 		window.clear();
-		window.draw(sprite);
+		window.draw(vt.output());
 		window.display();
 	}
 }

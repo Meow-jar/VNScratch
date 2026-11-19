@@ -1,6 +1,7 @@
 #pragma once
 #include <SFML/Graphics.hpp>
 #include <SFML/Graphics/Texture.hpp>
+#include <SFML/System/Vector2.hpp>
 #include <iostream>
 class mainMenu
 {
@@ -10,7 +11,13 @@ class mainMenu
 		void run();
 
 	public:
-		sf::Sprite Menu();
+		void Menu(); 
 	private:
 		sf::Texture texture;
+	private:	
+		struct UiItems	
+		{	
+			sf::Texture texture;	
+			sf::Vector2f position;	
+		};
 };

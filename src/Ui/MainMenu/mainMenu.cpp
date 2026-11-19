@@ -1,22 +1,28 @@
 #include <SFML/Graphics/Sprite.hpp>
+#include <SFML/System/Vector2.hpp>
 #include <iostream>
 #include <SFML/Graphics.hpp>
 #include <SFML/Graphics/Texture.hpp>
 #include "AssetManager/assetManager.hpp"
 #include "Ui/MainMenu/mainMenu.hpp"
-
+#include "VertexBatch/vertexBatch.hpp"
 mainMenu::mainMenu(){}
 
 void mainMenu::run()
 {
 	Menu();
 }
-sf::Sprite mainMenu::Menu()
+void mainMenu::Menu()
 {
 	std::cout<<"start mainMenu"<<std::endl;
+	vertexBatch vb;
 	assetManager am;
+	UiItems ui;
 	texture = am.loadTexture("assets/image/сontinue.png", "button");
-	sf::Sprite sprite(texture);
-	std::cout<<"stop mainMenu"<<std::endl;
-	return sprite;
+	ui.texture = texture;
+	ui.position = sf::Vector2f(100.f, 0.f);
+	vb.input(ui);
+	//sf::Sprite sprite(texture);
+	//sprite.setPosition(sf::Vector2f(1500, 250));
+	//std::cout<<"stop mainMenu"<<std::endl;
 }

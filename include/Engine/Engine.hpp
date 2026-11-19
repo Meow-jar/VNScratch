@@ -12,6 +12,7 @@ class Engine
 
 	private:
 		void startWindow();
+		void startUi();
 
 	private:
 		sf::Texture texture;
