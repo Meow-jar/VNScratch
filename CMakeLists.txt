@@ -17,7 +17,7 @@ add_executable(vnscratch
 
 target_include_directories(vnscratch PRIVATE include)
 
-target_compile_options(vnscratch PRIVATE -O0)
+target_compile_options(vnscratch PRIVATE -g -O0)
 target_link_libraries(vnscratch PRIVATE
     SFML::System
     SFML::Window

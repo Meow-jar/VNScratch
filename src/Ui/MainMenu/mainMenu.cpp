@@ -20,7 +20,7 @@ void mainMenu::Menu()
 	UiItems ui;
 	texture = am.loadTexture("assets/image/сontinue.png", "button");
 	ui.texture = texture;
-	ui.position = sf::Vector2f(100.f, 0.f);
+	ui.position = sf::Vector2f(100.f, 200.f);
 	vb.input(ui);
 	//sf::Sprite sprite(texture);
 	//sprite.setPosition(sf::Vector2f(1500, 250));

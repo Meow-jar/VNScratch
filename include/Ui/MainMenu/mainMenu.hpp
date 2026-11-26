@@ -18,6 +18,6 @@ class mainMenu
 		struct UiItems	
 		{	
 			sf::Texture texture;	
-			sf::Vector2f position;	
+			sf::Vector2f position;
 		};
 };
