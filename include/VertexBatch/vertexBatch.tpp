@@ -15,12 +15,12 @@ void vertexBatch::input(T UiItems)
 	topLeftVertex = UiItems.position;
 
 	topRightVertex = UiItems.position;
-	topRightVertex.x += texture.getSize().x;
+	topRightVertex.x += UiItems.texture.getSize().x;
 
 	bottomLeftVertex = UiItems.position;
-	bottomLeftVertex.y += texture.getSize().y;
+	bottomLeftVertex.y += UiItems.texture.getSize().y;
 
-	bottomRightVertex.x = UiItems.position.x + texture.getSize().x;
-	bottomRightVertex.y = UiItems.position.y + texture.getSize().y;
+	bottomRightVertex.x = UiItems.position.x + UiItems.texture.getSize().x;
+	bottomRightVertex.y = UiItems.position.y + UiItems.texture.getSize().y;
 
 }
