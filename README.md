@@ -15,4 +15,4 @@ make
 ```
 
 ## Documentation 
-Will be doing documentation soon 
+Will be doing documentation soon
