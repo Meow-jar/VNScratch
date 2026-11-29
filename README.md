@@ -16,3 +16,7 @@ make
 
 ## Documentation 
 Will be doing documentation soon
+
+## result
+This is the power of my engine. Yes, it’s primitive, but I built it myself, and I’m already proud of my engine. 
+![my engine's output|422](docs/assets/output.png)
