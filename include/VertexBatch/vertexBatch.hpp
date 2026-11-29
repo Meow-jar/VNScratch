@@ -1,5 +1,6 @@
 #pragma once
 #include <SFML/Graphics.hpp>
+#include <SFML/Graphics/PrimitiveType.hpp>
 #include <SFML/Graphics/Sprite.hpp>
 #include <SFML/Graphics/Texture.hpp>
 #include <SFML/Graphics/VertexArray.hpp>
@@ -15,7 +16,7 @@ class vertexBatch
 	public:
 		template<typename T>
 		void input(T UiItems);
-		sf::Sprite output();
+		sf::VertexArray output();
 
 	private:
 		inline static sf::Texture texture;
