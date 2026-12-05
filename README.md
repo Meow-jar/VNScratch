@@ -8,10 +8,18 @@ to build the engine, install SFML 3.1, and to build CMake, Ninja, GCC
 
 ```bash
 git clone https://github.com/Meow-jar/VNScratch.git
+cd VNScratch
 cmake -S. -B bin -G Ninja
 cmake --build bin
 cd bin
 cp vnscratch ..
+```
+or
+```bash
+git clone https://github.com/Meow-jar/VNScratch.git
+cd VNScratch
+chmod +x build.sh
+./build.sh
 ```
 
 ## Documentation 
