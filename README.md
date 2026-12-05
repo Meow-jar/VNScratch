@@ -4,14 +4,14 @@ Visual Novel Scratch is a visual novel engine that I make on my own, initially f
 
 ## Build 
 
-to build the engine, install SFML 3.1, CMake for build and GCC
+to build the engine, install SFML 3.1, and to build CMake, Ninja, GCC
 
 ```bash
 git clone https://github.com/Meow-jar/VNScratch.git
-mkdir bin
-cd bin 
-cmake ..
-make
+cmake -S. -B bin -G Ninja
+cmake --build bin
+cd bin
+cp vnscratch ..
 ```
 
 ## Documentation 
