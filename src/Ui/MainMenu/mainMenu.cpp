@@ -17,7 +17,8 @@ void mainMenu::Menu()
 	vertexBatch vb;
 	assetManager am;
 	UiItems ui;
-	texture = am.loadTexture("assets/image/сontinue.png", "button");
+	texture = am.loadTexture("assets/image/сontinue.png");
+
 	ui.texture = texture;
 	ui.position = sf::Vector2f(100.f, 200.f);
 	//ui.posX = 100.f;
