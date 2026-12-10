@@ -4,9 +4,9 @@
 template<typename T>
 void vertexBatch::input(T UiItems)
 {
+	/*
 	std::cout<<"input new object"<<"\n";
-
-	numObj = 0;
+	
 	numObj++;
         std::cout<<"number object: "<<numObj<<"\n"<<"\n";
 
@@ -21,12 +21,22 @@ void vertexBatch::input(T UiItems)
 	bottomRightVertex.x = UiItems.position.x + UiItems.texture.getSize().x;
 	bottomRightVertex.y = UiItems.position.y + UiItems.texture.getSize().y;
 
-	WindowVertex = sf::VertexArray(sf::PrimitiveType::TriangleStrip, 4);
+	uint numVertexWindow = numObj * 4;
+	WindowVertex = sf::VertexArray(sf::PrimitiveType::TriangleStrip, numVertexWindow);
 
-	WindowVertex[0].position = topLeftVertex;
-        WindowVertex[1].position = topRightVertex;
-        WindowVertex[2].position = bottomLeftVertex;
-	WindowVertex[3].position = bottomRightVertex;
+	uint numVertex = numVertexWindow - 4;
+
+	WindowVertex[numVertex].position = topLeftVertex;
+        WindowVertex[numVertex+1].position = topRightVertex;
+        WindowVertex[numVertex+2].position = bottomLeftVertex;
+	WindowVertex[numVertex+3].position = bottomRightVertex;
 
 	std::cout<<"stop"<<"\n";
+	*/
+
+	//loading in strusture in UiItemsVertexBatch
+
+	UiItemsVertexBatch batch;
+	batch.texture = UiItems.texture;
+	batch.position = UiItems.position;
 }

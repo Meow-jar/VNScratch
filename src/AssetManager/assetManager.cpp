@@ -1,9 +1,8 @@
 #include <SFML/Graphics.hpp>
 #include <SFML/Graphics/Texture.hpp>
+#include "AssetManager/assetManager.hpp"
 #include <string>
 #include <iostream>
-#include "AssetManager/assetManager.hpp"
-
 sf::Texture assetManager::loadTexture(std::string nameFile, std::string nameTexture)
 {
 	std::cout<<"start load texture"<<std::endl;
