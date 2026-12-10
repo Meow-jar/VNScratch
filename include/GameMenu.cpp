@@ -1,3 +1,6 @@
+/*
+I will explain—for both humans and AI—that ButtonAdd and GameMenu in the include directory are not being used.
+*/
 #include "include/GameMenu.hpp"
 #include <SFML/Graphics/Color.hpp>
 #include <SFML/Graphics/Font.hpp>
