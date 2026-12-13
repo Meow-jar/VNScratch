@@ -36,7 +36,7 @@ void vertexBatch::input(T UiItems)
 
 	//loading in strusture in UiItemsVertexBatch
 
-	UiItemsVertexBatch batch;
+	//UiItemsVertexBatch batch;
 	batch.texture = UiItems.texture;
 	batch.position = UiItems.position;
 }

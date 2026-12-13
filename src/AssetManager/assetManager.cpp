@@ -10,8 +10,7 @@ sf::Texture assetManager::loadTexture(std::string nameFile)
 	std::cout<<"start load texture"<<std::endl;
 	try 
 	{
-		sf::Texture texture(nameFile);
-		Texture = texture;
+		Texture = sf::Texture(nameFile);
 
 	}
 	catch(const sf::Exception& error_massage)

@@ -8,12 +8,12 @@
 #include "VertexBatch/vertexBatch.hpp"
 Draw::Draw():
 	window(sf::VideoMode({1920, 1080}), "VNScratch"){}
-
 void Draw::run()
 {
 	//mainMenu m;
 	vertexBatch vt;
 	//sf::Sprite sprite = m.Menu();
+	window.setVerticalSyncEnabled(true);
 	while (window.isOpen())
 	{
            

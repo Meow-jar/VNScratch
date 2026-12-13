@@ -16,17 +16,17 @@ class vertexBatch
 
 	public:
 		void createVertexWindow();
-		sf::VertexArray output();
+		sf::VertexArray& output();
 
 		template<typename T>
 		void input(T UiItems);
 
 	private:
+		sf::Vector2f topRightVertex;
+		sf::Vector2f topLeftVertex;
+		sf::Vector2f bottomLeftVertex;
+		sf::Vector2f bottomRightVertex;
 		inline static sf::Texture texture;
-		inline static sf::Vector2f topRightVertex;
-		inline static sf::Vector2f topLeftVertex;
-		inline static sf::Vector2f bottomLeftVertex;
-		inline static sf::Vector2f bottomRightVertex;
 		inline static sf::VertexArray WindowVertex;
 		inline static ushort numObj = 0;
 	        struct UiItemsVertexBatch
@@ -34,6 +34,7 @@ class vertexBatch
 			sf::Texture texture;
 			sf::Vector2f position;
 		};
+		inline static UiItemsVertexBatch batch;
 		
 };
 //add implementation method input
