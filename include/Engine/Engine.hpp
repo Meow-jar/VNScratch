@@ -1,5 +1,4 @@
 #pragma once
-
 #include <SFML/Graphics.hpp>
 #include <SFML/Graphics/Texture.hpp>
 #include <iostream>
@@ -12,6 +11,7 @@ class Engine
 
 	private:
 		void startWindow();
+		void startUi();
 
 	private:
 		sf::Texture texture;

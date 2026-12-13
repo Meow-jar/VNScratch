@@ -10,8 +10,8 @@ class assetManager
 	public:
 		assetManager(){};
 		~assetManager(){std::cout<<"free assetManager"<<std::endl;};
-		sf::Texture loadTexture(std::string nameFile, std::string nameTexture);
+		sf::Texture loadTexture(std::string nameFile);
 
 	private:
-		std::unordered_map<std::string, sf::Texture> Texture;
+		sf::Texture Texture;
 };
