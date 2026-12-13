@@ -2,6 +2,7 @@
 #include <iostream>
 #include <SFML/Graphics.hpp>
 #include <SFML/Graphics/Texture.hpp>
+#include <iterator>
 #include "AssetManager/assetManager.hpp"
 #include "Ui/MainMenu/mainMenu.hpp"
 #include "VertexBatch/vertexBatch.hpp"
@@ -17,19 +18,25 @@ void mainMenu::Menu()
 	vertexBatch vb;
 	assetManager am;
 	UiItems ui;
-	texture = am.loadTexture("assets/image/сontinue.png");
 
-	ui.texture = texture;
-	ui.position = sf::Vector2f(100.f, 200.f);
-	//ui.posX = 100.f;
-	//ui.posY = 200.f;
-	vb.input(ui);
-
-        ui.position = sf::Vector2f(100.f, 500.f);
-        ui.texture = texture;
+	ui.texture = am.loadTexture("assets/image/newgame.png");
+	ui.position = sf::Vector2f(1500.f, 200.f);
 	vb.input(ui);
 	vb.createVertexWindow();
-	//sf::Sprite sprite(texture);
-	//sprite.setPosition(sf::Vector2f(1500, 250));
-	//std::cout<<"stop mainMenu"<<std::endl;
+
+        ui.position = sf::Vector2f(1500.f, 400.f);
+        ui.texture = am.loadTexture("assets/image/сontinue.png");
+	vb.input(ui);
+	vb.createVertexWindow();
+
+        ui.position = sf::Vector2f(1500.f, 600.f);
+        ui.texture = am.loadTexture("assets/image/setting.png");
+	vb.input(ui);
+	vb.createVertexWindow();
+
+        ui.position = sf::Vector2f(1500.f, 800.f);
+        ui.texture = am.loadTexture("assets/image/exit.png");;
+	vb.input(ui);
+	vb.createVertexWindow();
+
 }
