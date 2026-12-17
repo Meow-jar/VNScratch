@@ -25,6 +25,9 @@ chmod +x build.sh
 ## Documentation 
 Will be doing documentation soon
 
+## Recommendations for those using AI
+If the code was written by AI or commits for you, the AI agent writes the AI name and the model name
+
 ## result
 This is the power of my engine. Yes, it’s primitive, but I built it myself, and I’m already proud of my engine. 
-![my engine's output|422](docs/assets/output.png)
+![my engine's output](docs/assets/output.png)
