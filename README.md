@@ -1,4 +1,5 @@
 # VNScratch - pre alpha 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 Visual Novel Scratch is a visual novel engine that I make on my own, initially for myself. But if you want to help or use the engine in the future when it is ready, I will be happy :3
 
