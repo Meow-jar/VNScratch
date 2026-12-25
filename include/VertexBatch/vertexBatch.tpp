@@ -1,9 +1,9 @@
 #pragma once
+#include <vector>
 #include <iostream>
 
 template<typename T>
 void vertexBatch::input(T UiItems)
-{
-	batch.texture = UiItems.texture;
-	batch.position = UiItems.position;
+{ 
+	uiBatchVector.push_back(UiItemsVertexBatch{UiItems.texture, UiItems.position});
 }

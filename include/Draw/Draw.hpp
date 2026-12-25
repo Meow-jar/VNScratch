@@ -6,7 +6,7 @@ class Draw
 {
 	public:
 		Draw();
-		~Draw(){std::cout<<"free Draw"<<std::endl;};
+		~Draw(){};
 		void run();
 
 	private:
@@ -14,7 +14,6 @@ class Draw
 		void update();
 		void render();
 
-	private:
 		sf::Texture texture;
 		sf::RenderWindow window;
 };

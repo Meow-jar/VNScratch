@@ -30,7 +30,7 @@ void Draw::run()
 	
 		}	
 		window.clear();
-		window.draw(vt.output());
+		window.draw(vt.output().WindowVertex, vt.output().states);
 		window.display();
 	}
 }

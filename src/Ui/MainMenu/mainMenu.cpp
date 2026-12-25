@@ -22,21 +22,19 @@ void mainMenu::Menu()
 	ui.texture = am.loadTexture("assets/image/newgame.png");
 	ui.position = sf::Vector2f(1500.f, 200.f);
 	vb.input(ui);
-	vb.createVertexWindow();
 
         ui.position = sf::Vector2f(1500.f, 400.f);
         ui.texture = am.loadTexture("assets/image/сontinue.png");
 	vb.input(ui);
-	vb.createVertexWindow();
 
         ui.position = sf::Vector2f(1500.f, 600.f);
         ui.texture = am.loadTexture("assets/image/setting.png");
 	vb.input(ui);
-	vb.createVertexWindow();
 
         ui.position = sf::Vector2f(1500.f, 800.f);
         ui.texture = am.loadTexture("assets/image/exit.png");;
 	vb.input(ui);
+
 	vb.createVertexWindow();
 
 }

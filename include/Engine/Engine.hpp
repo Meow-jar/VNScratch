@@ -6,13 +6,12 @@ class Engine
 {
 	public:
 		Engine();
-		~Engine(){std::cout<<"free Engine"<<std::endl;};
+		~Engine(){};
 		void run();
 
 	private:
 		void startWindow();
 		void startUi();
 
-	private:
 		sf::Texture texture;
 };

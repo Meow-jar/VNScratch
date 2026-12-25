@@ -7,14 +7,13 @@ class mainMenu
 {
 	public:
 		mainMenu();
-		~mainMenu(){std::cout<<"free mainMenu"<<std::endl;};
+		~mainMenu(){};
 		void run();
 
-	public:
 		void Menu(); 
 	private:
 		sf::Texture texture;
-	private:	
+
 		struct UiItems	
 		{	
 			sf::Texture texture;	

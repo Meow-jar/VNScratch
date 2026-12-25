@@ -5,22 +5,11 @@
 #include <SFML/Graphics/Texture.hpp>
 #include <SFML/Graphics/VertexArray.hpp>
 #include <SFML/System/Vector2.hpp>
+#include <vector>
 #include <iostream>
 
 class vertexBatch
 {
-	public:
-		vertexBatch();
-		~vertexBatch(){std::cout<<"free VertexBatch"<<"\n";};
-		void run();
-
-	public:
-		void createVertexWindow();
-		sf::VertexArray& output();
-
-		template<typename T>
-		void input(T UiItems);
-
 	private:
 		sf::Vector2f topRightVertex;
 		sf::Vector2f topLeftVertex;
@@ -28,14 +17,34 @@ class vertexBatch
 		sf::Vector2f bottomRightVertex;
 		inline static sf::Texture texture;
 		inline static sf::VertexArray WindowVertex;
-		inline static ushort numObj = 0;
+		inline static ushort objProc = 0;
 	        struct UiItemsVertexBatch
 		{
 			sf::Texture texture;
 			sf::Vector2f position;
 		};
-		inline static UiItemsVertexBatch batch;
-		
+		inline static UiItemsVertexBatch uiBatch;
+		struct outputItemsWindowBatch
+		{
+			sf::VertexArray WindowVertex;
+			sf::RenderStates states;
+		};
+		inline static outputItemsWindowBatch outputBatch;
+		inline static std::vector<UiItemsVertexBatch> uiBatchVector;
+
+	public:
+		vertexBatch();
+		~vertexBatch(){};
+
+		void run();
+		void createVertexWindow();
+		void createTextureAtlas();
+
+		vertexBatch::outputItemsWindowBatch& output();
+
+		template<typename T>
+		void input(T UiItems);
+
 };
 //add implementation method input
 #include "vertexBatch.tpp"

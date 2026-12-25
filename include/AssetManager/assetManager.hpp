@@ -9,7 +9,7 @@ class assetManager
 {
 	public:
 		assetManager(){};
-		~assetManager(){std::cout<<"free assetManager"<<std::endl;};
+		~assetManager(){};
 		sf::Texture loadTexture(std::string nameFile);
 
 	private:

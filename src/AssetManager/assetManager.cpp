@@ -7,7 +7,7 @@
 #include <iostream>
 sf::Texture assetManager::loadTexture(std::string nameFile)
 {
-	std::cout<<"start load texture"<<std::endl;
+	std::cout<<"load texture: "<<nameFile<<"\n";
 	try 
 	{
 		Texture = sf::Texture(nameFile);
@@ -18,7 +18,6 @@ sf::Texture assetManager::loadTexture(std::string nameFile)
 		std::cout<<"error load texture: "<<error_massage.what()<<"\n";
 		std::exit(EXIT_FAILURE);
 	}
-	
-	std::cout<<"exit load texture"<<std::endl;
+
 	return Texture;
 }
